@@ -17,7 +17,8 @@
     "check-bundle-size": "node scripts/check-bundle-size.mjs",
     "make-spa-fallback": "node scripts/make-spa-fallback.mjs",
     "verify": "pnpm run format:check && pnpm run typecheck && pnpm run test && pnpm run build && pnpm run check-bundle-size",
-    "test:coverage": "vitest run --coverage"
+    "test:coverage": "vitest run --coverage",
+    "coverage:badge": "node scripts/update-coverage-badge.mjs"
   },
   "dependencies": {
     "@yyc3/i18n-core": "3.6.1",
