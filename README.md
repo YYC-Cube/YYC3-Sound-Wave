@@ -51,6 +51,7 @@
 </p>
 
 ---
+[![Coverage](https://img.shields.io/badge/coverage-74%25-green)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 > **_YYC³_**（YanYuCloudCube™ · 注册商标）
 > _言启象限 | 语枢未来_
