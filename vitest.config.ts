@@ -25,5 +25,17 @@ export default defineConfig({
     setupFiles: ["./src/test/setup.ts"],
     include: ["src/**/*.{test,spec}.{ts,tsx}"],
     css: false,
+    coverage: {
+      provider: "v8",
+      reporter: ["text", "html"],
+      include: ["src/app/player/**", "src/app/i18n/**"],
+      exclude: ["src/test/**", "src/**/*.test.*"],
+      thresholds: {
+        statements: 72,
+        branches: 52,
+        functions: 67,
+        lines: 74,
+      },
+    },
   },
 })

@@ -49,8 +49,8 @@ jobs:
       - name: Format check
         run: pnpm run format:check
 
-      - name: Unit tests
-        run: pnpm run test
+      - name: Unit tests with coverage gate
+        run: pnpm run test:coverage
 
       - name: Type check
         run: pnpm run typecheck
