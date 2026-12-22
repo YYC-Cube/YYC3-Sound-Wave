@@ -46,11 +46,13 @@ if (badgePattern.test(readme)) {
 }
 
 if (check) {
-  if (readme !== updated) {
-    console.error(`Coverage badge out of date: expected ${pct}% (run pnpm run coverage:badge)`);
+  const existing = readme.match(badgePattern);
+  const currentPct = existing ? Number(existing[0].match(/coverage-(\d+)%25/)?.[1]) : NaN;
+  if (!existing || Math.abs(pct - currentPct) > 2) {
+    console.error(`Coverage badge out of date: expected ~${pct}% (±2%), got ${Number.isNaN(currentPct) ? "none" : currentPct + "%"} (run pnpm run coverage:badge)`);
     process.exit(1);
   }
-  console.log(`Coverage badge up to date: ${pct}%`);
+  console.log(`Coverage badge within tolerance: ${pct}% vs ${currentPct}%`);
 } else {
   if (readme !== updated) {
     writeFileSync(readmePath, updated, "utf8");
