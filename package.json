@@ -5,6 +5,7 @@
   "description": "YYC³ SoundWave — bilingual neon-glass music player UI built with React 19 + Vite",
   "license": "MIT",
   "type": "module",
+  "keywords": ["yyc3-music-player", "ai-family", "audio", "coverage-gated", "music-app", "music-player", "react", "typescript", "yanyucloudcube", "yyc3"],
   "scripts": {
     "dev": "vite --config vite.figma.config.ts",
     "build": "vite build --config vite.figma.config.ts",
