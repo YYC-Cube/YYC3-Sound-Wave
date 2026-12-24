@@ -196,6 +196,15 @@ grep -rn '^tags: \[[^]]*\],\[' docs/0*/*.md
 | v1.1.0 | 2026-12-18 | 新增 08 智能演进目录（对标评估 / 生产闭环 / 路线图）与 logs 日志目录条目 | YYC³ Team |
 | v1.0.0 | 2026-12-18 | 新建文档总索引，收录 8 个项目级编号目录与 3 个团队级配套目录 | YYC³ Team |
 
+
+<!-- yyc3:dev-docs-index -->
+## 开发者文档（统一入口）
+
+- [开发者文档目录索引](./yyc3-music-player/README.md)
+- [架构说明](./yyc3-music-player/yyc3-music-player-架构说明.md)
+- [快速开始与构建测试](./yyc3-music-player/yyc3-music-player-快速开始-构建测试.md)
+- [发布运维与 FAQ](./yyc3-music-player/yyc3-music-player-发布运维-FAQ.md)
+
 ---
 
 <p align="center">

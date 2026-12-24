@@ -308,7 +308,7 @@ function figmaSiteConfiguration(config: FigmaSiteConfiguration): Plugin {
             attrs: { name: 'robots', content: 'noindex, nofollow' },
             injectTo: 'head',
           })
-        if (config.icons?.icon)
+        if (config.icons?.icon && !/rel=["']icon["']/i.test(html))
           tags.push({
             tag: 'link',
             attrs: { rel: 'icon', href: config.icons.icon },
