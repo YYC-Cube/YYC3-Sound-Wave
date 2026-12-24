@@ -29,9 +29,14 @@ import { useI18n } from "../i18n/I18nProvider"
 /** 构建基址（Pages 子路径 / 开发根路径），保证 artwork 锚定正确 */
 const BASE = import.meta.env.BASE_URL
 
-/** artwork 多尺寸复用六端图标资产 */
-const ARTWORK_SIZES = [96, 192, 256, 384, 512].map((size) => ({
-  src: `${BASE}yyc3-icons/android/mipmap-xxxhdpi/ic_launcher.png`,
+/** artwork 多尺寸复用 public/yyc3-icons 对应尺寸版本，确保声明尺寸与实际像素一致 */
+const ARTWORK_SIZES = [
+  { file: "yyc3-icons/favicon/favicon-96x96.png", size: 96 },
+  { file: "yyc3-icons/web/favicon-192.png", size: 192 },
+  { file: "yyc3-icons/web/favicon-256.png", size: 256 },
+  { file: "yyc3-icons/web/favicon-512.png", size: 512 },
+].map(({ file, size }) => ({
+  src: `${BASE}${file}`,
   sizes: `${size}x${size}`,
   type: "image/png",
 }))
