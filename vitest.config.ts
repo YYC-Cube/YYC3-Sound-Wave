@@ -1,7 +1,7 @@
 import { defineConfig } from "vitest/config"
 import react from "@vitejs/plugin-react"
 import path from "node:path"
-import packageAliases from "./.figma/make/migrated-package-aliases.json" assert { type: "json" }
+import packageAliases from "./package-aliases.config.json" assert { type: "json" }
 
 /**
  * Vitest 独立配置 — 复用 vite 别名，环境 jsdom。

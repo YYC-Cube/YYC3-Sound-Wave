@@ -168,7 +168,7 @@ phase: development
 本行为准则改编自 [Contributor Covenant](https://www.contributor-covenant.org)，版本 **2.1**，遵循其 CC BY 4.0 许可，并按本项目的语言习惯与团队规范译写为简体中文。
 
 - 英文原文：<https://www.contributor-covenant.org/version/2/1/code_of_conduct/>
-- 本文档遵循 [YYC³ 团队标头标尾规范](./docs/YYC3-团队通用-标规文档/YYC3-团队通用-标头标尾.md) 编排标头与标尾。
+- 本文档遵循 [YYC³ 团队标头标尾规范](docs/YYC3-团队通用-标规文档/README.md) 编排标头与标尾。
 
 ---
 
@@ -177,8 +177,8 @@ phase: development
 - [Contributor Covenant 2.1 英文原文](https://www.contributor-covenant.org/version/2/1/code_of_conduct/)
 - [YYC³ 贡献指南](./CONTRIBUTING.md) — 贡献流程、分支与提交规范、质量门禁
 - [YYC³ 安全政策](./SECURITY.md) — 漏洞保密报告渠道与响应时限
-- [YYC³ 团队标头标尾规范](./docs/YYC3-团队通用-标规文档/YYC3-团队通用-标头标尾.md) — 品牌与文档格式规范
-- [YYC³ 团队通用-开发标准](./docs/YYC3-团队通用-标规文档/YYC3-团队通用-开发标准.md) — 团队级开发标准
+- [YYC³ 团队标头标尾规范](docs/YYC3-团队通用-标规文档/README.md) — 品牌与文档格式规范
+- [YYC³ 团队通用-开发标准](docs/YYC3-团队通用-标规文档/README.md) — 团队级开发标准
 - [YYC³ SoundWave 项目总览手册](./docs/00-YYC3-项目总览-目录索引/001-YYC3-项目总览-项目总览手册.md) — 项目事实基准
 
 ---
