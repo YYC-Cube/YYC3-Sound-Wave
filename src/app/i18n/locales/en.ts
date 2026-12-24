@@ -83,7 +83,7 @@ export const en: TranslationMap = {
     registerSubtitle: "Create your account and start your musical journey",
     email: "Email Address",
     emailPlaceholder: "Enter your email",
-    password: "Password",
+    passwordLabel: "Password",
     passwordPlaceholder: "Enter your password",
     name: "Full Name",
     namePlaceholder: "Enter your full name",

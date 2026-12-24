@@ -82,7 +82,7 @@ export const zhCN: TranslationMap = {
     registerSubtitle: "创建账号，开启你的音乐之旅",
     email: "邮箱地址",
     emailPlaceholder: "请输入邮箱",
-    password: "密码",
+    passwordLabel: "密码",
     passwordPlaceholder: "请输入密码",
     name: "姓名",
     namePlaceholder: "请输入姓名",

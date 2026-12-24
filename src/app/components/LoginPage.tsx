@@ -100,7 +100,7 @@ export default function LoginPage() {
             transition={{ duration: 0.5, delay: 0.5 }}
           >
             <Label htmlFor="password" className="text-gray-200 mb-2 block">
-              {t("auth.password")}
+              {t("auth.passwordLabel")}
             </Label>
             <div className="relative">
               <Lock
