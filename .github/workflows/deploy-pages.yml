@@ -49,20 +49,15 @@ jobs:
       - name: Full quality gates
         run: pnpm run verify
 
-      - name: Configure Pages base path
-        run: |
-          # GitHub Pages 项目站点路径为 /<repo-name>/
-          echo "FIGMA_PUBLIC_URL=/YYC3-MusicPlayer" >> "$GITHUB_ENV"
-
-      - name: Rebuild with Pages base and regenerate SPA fallback
+      - name: Rebuild for custom domain root and regenerate SPA fallback
         run: |
           pnpm run build
           pnpm run make-spa-fallback
 
-      - name: Verify base-anchored assets
+      - name: Verify root-anchored assets
         run: |
-          grep -q 'href="/YYC3-MusicPlayer/yyc3-icons/' dist/index.html || { echo "[base] apple-touch-icon 未带基址"; exit 1; }
-          grep -q 'href="/YYC3-MusicPlayer/assets/' dist/index.html || { echo "[base] 静态资源未带基址"; exit 1; }
+          grep -q 'href="/yyc3-icons/' dist/index.html || { echo "[base] apple-touch-icon 未带根基址"; exit 1; }
+          grep -q 'href="/assets/' dist/index.html || { echo "[base] 静态资源未带根基址"; exit 1; }
           test -f dist/404.html || { echo "[base] 404.html 缺失"; exit 1; }
           echo "[base] 基址锚定校验通过"
 
@@ -94,7 +89,7 @@ jobs:
       - name: Health probe (首页 / 深链 / 静态资源)
         run: |
           sleep 10
-          BASE="https://yyc-cube.github.io/YYC3-MusicPlayer"
+          BASE="https://soundwave.yyc3.fun"
 
           probe() {
             local path="$1" expect="$2"
@@ -118,10 +113,10 @@ jobs:
           probe "/demos/track-2.mp3" "200"
           probe "/demos/track-3.mp3" "200"
 
-          # 基址锚定断言：入口 HTML 中的静态资源引用应带 /YYC3-MusicPlayer/ 前缀
+          # 基址锚定断言：入口 HTML 中的静态资源引用应从站点根路径提供
           INDEX_HTML=$(curl -s -L --max-time 30 "${BASE}/")
-          if echo "$INDEX_HTML" | grep -q 'href="/YYC3-MusicPlayer/assets/'; then
-            echo "[probe] ✓ 入口资源引用已带基址"
+          if echo "$INDEX_HTML" | grep -q 'href="/assets/'; then
+            echo "[probe] ✓ 入口资源引用已带根基址"
           else
             echo "[probe] ✗ 入口资源引用未带基址（base 配置失效）"
             exit 1
